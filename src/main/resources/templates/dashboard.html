@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" th:replace="layout :: layoutBase(~{::contenido})">
+
+<!--Este fragment inserta código dentro de otro-->
+<div th:fragment="contenido">
+	<div class="row mb-3">
+		<h2>Dashboard</h2>
+	</div>
+	<th:block th:utext="${alert}"></th:block>
+	<th:block th:utext="${toast}"></th:block>
+</div>
+
+</html>
